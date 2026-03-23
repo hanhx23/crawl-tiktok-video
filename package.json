@@ -1,0 +1,12 @@
+{
+  "name": "tikglide-downloader",
+  "version": "1.0.0",
+  "description": "TikTok Downloader using TikWM API",
+  "main": "api/server.js", 
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "scripts": {
+    "start": "node api/server.js"
+  }
+}
